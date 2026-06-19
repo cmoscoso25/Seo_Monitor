@@ -1,0 +1,10 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+rich>=13.7.0
+python-dotenv>=1.0.0
+
+# Google Search Console API (opcional — solo necesario con --gsc)
+google-api-python-client>=2.115.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0

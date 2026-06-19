@@ -1,0 +1,22 @@
+# Entorno virtual
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Credenciales y tokens — NUNCA subir al repo
+.env
+credentials.json
+token.json
+
+# Reportes generados
+reports/
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
